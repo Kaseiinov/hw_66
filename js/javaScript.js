@@ -1,6 +1,8 @@
 'use strict'
 
 window.addEventListener('load', () => {
+    // Task-1
+
     const container = document.getElementById('container')
     const input = document.getElementById('add-item-btn')
 
@@ -29,8 +31,12 @@ window.addEventListener('load', () => {
         }, 5000)
 
         button.addEventListener('click', () => {
-            clearTimeout(id)
+            clearTimeout(timeOutId)
             div.hidden = true
         })
     })
+
+
+
+
 })

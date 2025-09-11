@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <script src="js/javaScript.js"></script>
+
+    <title>Document</title>
+</head>
+
+<style>
+    .container {
+        max-width: 900px;
+        width: 90%;
+        margin: 0 auto;
+        padding: 15px 0;
+        text-align: center;
+    }
+
+    .button {
+        padding: 8px 15px;
+        font-size: 16px;
+        border: none;
+        border-radius: 5px;
+        background-color: #3498db;
+        color: white;
+        cursor: pointer;
+    }
+
+    #box[hidden] {
+        display: none; /* hide when hidden attribute is present */
+    }
+
+    #box {
+        position: fixed;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        border: 1px solid silver;
+        padding: 30px 40px;
+        background-color: #fff;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+        z-index: 1000;
+    }
+
+
+
+</style>
+
+<body>
+<div id="container" class="container">
+
+<!--    Task-1-->
+    <input type="button" value="+" id="add-item-btn">
+
+
+</div>
+
+
+
+</body>
+</html>
