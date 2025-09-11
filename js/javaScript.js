@@ -1,25 +1,36 @@
-let array = ['string-3', 'string-5', 'string-2', 'string-6', 'string-4', 'string-1'];
+'use strict'
 
-for (let i = 0; i < array.length; i++) {
-    let element = document.getElementById(array[i]).textContent;
-    console.log(element);
-}
+window.addEventListener('load', () => {
+    const container = document.getElementById('container')
+    const input = document.getElementById('add-item-btn')
 
-const elements = document.getElementsByClassName('element');
+    let div = document.createElement('div')
+    div.id = 'box'
+    div.hidden = true
 
-for (let i = 0; i < elements.length; i++) {
-    if (i < 3) {
-        elements[i].style.color = 'red';
-    } else {
-        elements[i].style.color = 'green';
-    }
-}
+    let notification = document.createElement('p')
+    notification.innerText = 'Notification'
 
-const container = document.querySelector('#container');
+    let button = document.createElement('button')
+    button.classList.add('button')
+    button.innerText = 'close'
 
-for (let i = 0; i < 5; i++) {
-    let element = document.createElement('div');
-    element.innerHTML = `Element ${i + 1}`;
-    element.classList.add('element');
-    container.appendChild(element);
-}
+    div.append(notification, button)
+
+    let timeOutId
+
+    input.addEventListener('click', () => {
+        clearTimeout(timeOutId)
+        container.append(div)
+        div.hidden = false
+
+        timeOutId = setTimeout(() => {
+            div.hidden = true
+        }, 5000)
+
+        button.addEventListener('click', () => {
+            clearTimeout(id)
+            div.hidden = true
+        })
+    })
+})

@@ -5,39 +5,61 @@
     <meta name="viewport"
           content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <script src="js/javaScript.js"></script>
+
     <title>Document</title>
 </head>
 
 <style>
-    body {
-        font-family: Arial, sans-serif;
-        padding: 20px;
+    .container {
+        max-width: 900px;
+        width: 90%;
+        margin: 0 auto;
+        padding: 15px 0;
+        text-align: center;
     }
-    #container {
-        margin-top: 20px;
-        padding: 10px;
-        border: 1px solid black;
+
+    .button {
+        padding: 8px 15px;
+        font-size: 16px;
+        border: none;
+        border-radius: 5px;
+        background-color: #3498db;
+        color: white;
+        cursor: pointer;
+    }
+
+    #box[hidden] {
+        display: none; /* hide when hidden attribute is present */
+    }
+
+    #box {
+        position: fixed;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        border: 1px solid silver;
+        padding: 30px 40px;
+        background-color: #fff;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+        z-index: 1000;
     }
 </style>
 
 <body>
-    <div id="string-1">Ядра в вёдра, выдру в тундру!</div>
-    <div id="string-2">Выдрав с выдры в тундре гетры</div>
-    <div id="string-3">В недрах тундры, выдры в гетрах</div>
-    <div id="string-4">Выстру гетрой выдре морду</div>
-    <div id="string-5">Тырят в вёдра ядра кедров!</div>
-    <div id="string-6">Выстру выдрой ядра кедров</div>
+<div id="container" class="container">
+    <input type="button" value="+" id="add-item-btn">
 
-    <div class="element">Element 1</div>
-    <div class="element">Element 2</div>
-    <div class="element">Element 3</div>
-    <div class="element">Element 4</div>
-    <div class="element">Element 5</div>
-    <div class="element">Element 6</div>
+<!--    <div id="box" hidden>-->
+<!--        <p>Notification</p>-->
+<!--        <button class="button">close</button>-->
+<!--    </div>-->
+</div>
 
-    <div id="container"></div>
-
-    <script src="js/javaScript.js"></script>
 
 
 </body>
