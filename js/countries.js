@@ -24,7 +24,8 @@ window.addEventListener('load', () => {
             let a = document.createElement('a')
             let li = document.createElement('li')
 
-            a.href = `/country.html?name=${c.name.common}`
+            a.setAttribute('target', '_blank')
+            a.href = `../country.html?name=${c.name.common}`
             a.innerText = c.name.common
             li.append(a)
             ul.append(li)
